@@ -29,4 +29,4 @@ components.
 
 ## Deployment
 
-Endpoints live at: https://smallsmartsandbox.github.io/
+Endpoints live at: https://pearlsandbox.github.io/

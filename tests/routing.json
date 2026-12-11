@@ -1,6 +1,6 @@
 {
   "tests": {
-    "repository": "https://github.com/SmallSmartSandbox/tests",
+    "repository": "https://github.com/pearlsandbox/tests",
     "branch": "main",
     "levels": {
       "simple": {

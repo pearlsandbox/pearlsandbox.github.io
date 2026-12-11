@@ -1,7 +1,7 @@
 {
   "ethics": {
     "description": "SSSB Code of Ethics for AI Systems.",
-    "repository": "https://github.com/SmallSmartSandbox/ethics",
+    "repository": "https://github.com/pearlsandbox/ethics",
     "branch": "main",
     "file": "code/code.md"
   }
