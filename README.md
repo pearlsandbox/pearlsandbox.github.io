@@ -1,4 +1,6 @@
-# PEARL Sandbox (SSSB)
+# PEARL Sandbox
+
+PEARL stands for **Platform for Ethically Affirming Reinforcement Learning**.
 
 General project site and routing hub for the PEARL Sandbox ecosystem.
 
@@ -15,8 +17,9 @@ components.
 | **`/`**        | Routing page (infrastructure entry point). |
 | **`/visual/`** | General project site. |
 | **`/tests/`**  | Access to `routing.json` for automated tests. |
-| **`/ethics/`** | Access to the SSSB Code of Ethics for AI Systems. |
+| **`/ethics/`** | Access to the PEARL Code of Ethics for AI Systems. |
 | **`/cli/`**    | CLI banners and assets. |
+| **`/assets/`** | Shared stylesheet and PEARL logo assets. |
 
 ## Components
 
