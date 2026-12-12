@@ -1,10 +1,10 @@
-# SmallSmartSandbox (SSSB)
+# PEARL Sandbox (SSSB)
 
-General project site and routing hub for the SmallSmartSandbox ecosystem.
+General project site and routing hub for the PEARL Sandbox ecosystem.
 
 ## Overview
 
-SmallSmartSandbox is an experimental project for testing and studying autonomous AI behavior
+PEARL Sandbox is an experimental project for testing and studying autonomous AI behavior
 in controlled environments. This site advertises the project and provides routing to its
 components.
 
