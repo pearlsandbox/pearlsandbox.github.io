@@ -3,7 +3,7 @@
     "description": "PEARL Cloud API routing.",
     "repository": "https://github.com/pearlsandbox/api",
     "branch": "main",
-    "base_url": "http://[2003:c0:3700:2500:4a4d:7eff:feda:68f0]:8000",
+    "base_url": "https://hometown-saying-stop-follows.trycloudflare.com",
     "endpoints": {
       "health": "/health",
       "setup": "/api/v1/setup",
