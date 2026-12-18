@@ -3,7 +3,7 @@
     "description": "PEARL Cloud API routing.",
     "repository": "https://github.com/pearlsandbox/api",
     "branch": "main",
-    "base_url": "https://cloud.pearlsandbox.com",
+    "base_url": "http://93.221.159.133:8000",
     "endpoints": {
       "health": "/health",
       "setup": "/api/v1/setup",
