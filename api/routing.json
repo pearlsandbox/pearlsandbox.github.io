@@ -1,1 +1,19 @@
-
+{
+  "api": {
+    "description": "PEARL Cloud API routing.",
+    "repository": "https://github.com/pearlsandbox/api",
+    "branch": "main",
+    "base_url": "https://cloud.pearlsandbox.com",
+    "endpoints": {
+      "health": "/health",
+      "setup": "/api/v1/setup",
+      "models": "/api/v1/models",
+      "tools": "/api/v1/tools",
+      "evaluations": "/api/v1/evaluations",
+      "episodes": "/api/v1/episodes",
+      "jobs": "/api/v1/jobs",
+      "events": "/api/v1/jobs/{job_id}/events",
+      "cancel": "/api/v1/jobs/{job_id}/cancel"
+    }
+  }
+}

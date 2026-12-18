@@ -16,6 +16,7 @@ components.
 |------------|----------------------------------------------|
 | **`/`**        | Routing page (infrastructure entry point). |
 | **`/visual/`** | General project site. |
+| **`/api/`**    | Public routing information for the PEARL Cloud API. |
 | **`/tests/`**  | Access to `routing.json` for automated tests. |
 | **`/ethics/`** | Access to the PEARL Code of Ethics for AI Systems. |
 | **`/cli/`**    | CLI banners and assets. |
