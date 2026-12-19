@@ -4,6 +4,8 @@
     "repository": "https://github.com/pearlsandbox/api",
     "branch": "main",
     "base_url": "https://pearl-api.tailbb11f0.ts.net",
+    "console": "https://pearl-api.tailbb11f0.ts.net/console",
+    "console_repository": "https://github.com/pearlsandbox/console",
     "endpoints": {
       "health": "/health",
       "setup": "/api/v1/setup",
