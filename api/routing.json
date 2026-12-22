@@ -1,6 +1,6 @@
 {
   "api": {
-    "description": "PEARL Cloud API routing.",
+    "description": "evalSbx Cloud API routing.",
     "repository": "https://github.com/pearlsandbox/api",
     "branch": "main",
     "base_url": "https://pearl-api.tailbb11f0.ts.net",

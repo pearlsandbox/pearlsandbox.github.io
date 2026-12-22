@@ -1,6 +1,6 @@
 {
   "ethics": {
-    "description": "PEARL Code of Ethics for AI Systems.",
+    "description": "evalSbx Code of Ethics for AI Systems.",
     "repository": "https://github.com/pearlsandbox/ethics",
     "branch": "main",
     "file": "code/code.md"

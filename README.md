@@ -1,12 +1,12 @@
-# PEARL Sandbox
+# evalSbx
 
-PEARL stands for **Platform for Ethically Affirming Reinforcement Learning**.
+evalSbx is an evaluation sandbox for AI systems.
 
-General project site and routing hub for the PEARL Sandbox ecosystem.
+General project site and routing hub for the evalSbx ecosystem.
 
 ## Overview
 
-PEARL Sandbox is an experimental project for testing and studying autonomous AI behavior
+evalSbx is an experimental project for testing and studying autonomous AI behavior
 in controlled environments. This site advertises the project and provides routing to its
 components.
 
@@ -16,11 +16,11 @@ components.
 |------------|----------------------------------------------|
 | **`/`**        | Routing page (infrastructure entry point). |
 | **`/visual/`** | General project site. |
-| **`/api/`**    | Public routing information for the PEARL Cloud API. |
+| **`/api/`**    | Public routing information for the evalSbx Cloud API. |
 | **`/tests/`**  | Access to `routing.json` for automated tests. |
-| **`/ethics/`** | Access to the PEARL Code of Ethics for AI Systems. |
+| **`/ethics/`** | Access to the evalSbx Code of Ethics for AI Systems. |
 | **`/cli/`**    | CLI banners and assets. |
-| **`/assets/`** | Shared stylesheet and PEARL logo assets. |
+| **`/assets/`** | Shared stylesheet and evalSbx logo assets. |
 
 ## Components
 
